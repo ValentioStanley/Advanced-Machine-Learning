@@ -1,0 +1,5 @@
+Tautan Dataset dapat dikunjungi di sini:
+https://www.kaggle.com/datasets/parasharmanas/movie-recommendation-system/data
+
+Tidak didownload karena ukuran datasetnya sangat besar hingga memakan kapasitas penyimpanan
+Maka, menggunakan notebook tersedia di cloud kaggle
